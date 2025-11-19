@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Resumen Spring Framework</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Spring Framework</h1>
+      <p>Plataforma modular para construir aplicaciones Java empresariales y modernas.</p>
+    </header>
+
+    <main>
+      <section>
+        <h2>Arquitectura básica</h2>
+        <p>
+          Spring se apoya en el patrón de Inversión de Control (IoC) y en la inyección de dependencias
+          para desacoplar componentes. Su contenedor central gestiona el ciclo de vida de los beans,
+          lo que facilita el testeo, la reutilización y la configuración declarativa mediante XML,
+          anotaciones o Java Config.
+        </p>
+      </section>
+
+      <section>
+        <h2>Funcionalidades principales</h2>
+        <div class="grid">
+          <article class="card">
+            <h3>Spring Core &amp; Beans</h3>
+            <p>Administra objetos de negocio, sus dependencias y el ciclo completo de vida.</p>
+            <ul>
+              <li>Contenedor IoC ligero</li>
+              <li>Scopes personalizados</li>
+              <li>Eventos de aplicación</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>Spring MVC &amp; WebFlux</h3>
+            <p>Frameworks web síncronos y reactivos para APIs y aplicaciones web.</p>
+            <ul>
+              <li>Controladores REST</li>
+              <li>Validación y binding</li>
+              <li>Soporte para SSE y WebSockets</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>Spring Data</h3>
+            <p>Simplifica el acceso a datos relacionales y NoSQL con repositorios coherentes.</p>
+            <ul>
+              <li>Consultas derivadas</li>
+              <li>Auditoría automática</li>
+              <li>Integración con JPA, MongoDB, Redis, Neo4j y más</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>Spring Security</h3>
+            <p>Proporciona autenticación y autorización extensibles.</p>
+            <ul>
+              <li>Filtros declarativos</li>
+              <li>OAuth2 y OpenID Connect</li>
+              <li>Protección CSRF, CORS y políticas de contraseñas</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>Spring Boot</h3>
+            <p>Acelera el arranque con autoconfiguración, starters y servidores embebidos.</p>
+            <ul>
+              <li>Actuators de monitoreo</li>
+              <li>Perfiles y externalización de configuración</li>
+              <li>Empaquetado listo para la nube</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>Spring Cloud</h3>
+            <p>Suite para arquitecturas distribuidas y microservicios.</p>
+            <ul>
+              <li>Configuración centralizada</li>
+              <li>Balanceo, circuit breakers y descubrimiento</li>
+              <li>Gateway y observabilidad</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section>
+        <h2>Servicios transversales</h2>
+        <p>
+          Spring AOP permite aplicar aspectos como logging o seguridad sin invadir el código
+          de negocio. Módulos como Spring Batch, Integration y Messaging permiten manejar
+          procesos por lotes, orquestación y mensajería asincrónica sobre RabbitMQ, Kafka o JMS.
+        </p>
+      </section>
+
+      <section>
+        <h2>Ventajas clave</h2>
+        <ul>
+          <li>Modularidad: adopta solo los componentes necesarios.</li>
+          <li>Productividad: configuración reducida y herramientas de arranque rápido.</li>
+          <li>Escalabilidad: soporte nativo para microservicios y despliegue en la nube.</li>
+          <li>Comunidad amplia: documentación extensa, guías y ecosistema activo.</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>© 2025 - Resumen Spring Framework</footer>
+  </body>
+</html>
+
